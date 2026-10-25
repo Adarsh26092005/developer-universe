@@ -38,11 +38,11 @@ export const experience: ExperienceEntry[] = [
     },
     {
         id: 'club member',
-        role: 'Hacker Earth Tech-team Member',
+        role: 'Hacker Earth Tech-team Cordinator',
         organization: 'Hacker Earth',
         period: 'September 2025 — Present',
         summary:
-            'Currently working as a member and organising the events of club',
+            'Currently working as technical cordinator of the club',
         highlights: [
             'organizing the club events',
             'CMRIT',
